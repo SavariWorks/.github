@@ -18,45 +18,39 @@ Independent software studio building open-source, privacy-focused applications a
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center">
-
-<a href="https://github.com/sahaya-savari/daily-spark"><img src="https://raw.githubusercontent.com/sahaya-savari/daily-spark/main/public/logo-6.png" width="80" height="80" alt="Daily Spark"></a>
-
-<h3>Daily Spark</h3>
-<p>A calm, offline-first habit tracker and journal designed to help you build consistency.</p>
-<p><sub>Android · Windows · Linux · macOS · Web</sub></p>
-
-<a href="https://github.com/sahaya-savari/daily-spark/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/sahaya-savari/daily-spark?label=Release&color=2563eb"></a>
-<a href="https://github.com/sahaya-savari/daily-spark/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/sahaya-savari/daily-spark/total?label=Downloads"></a>
-
-<p><a href="https://github.com/sahaya-savari/daily-spark">Source</a> · <a href="https://github.com/sahaya-savari/daily-spark/releases">Download</a> · <a href="https://dailyspark.sahayasavari.dev/">Website</a></p>
-</td>
-<td width="33%" valign="top" align="center">
-
-<a href="https://github.com/sahaya-savari/sli-vault"><img src="https://raw.githubusercontent.com/sahaya-savari/sli-vault/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" width="80" height="80" alt="SLI Vault"></a>
-
-<h3>SLI Vault</h3>
-<p>A private, local-first library for organizing links, notes and images.</p>
-<p><sub>Android · Windows · Linux</sub></p>
-
-<a href="https://github.com/sahaya-savari/sli-vault/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/sahaya-savari/sli-vault?label=Release&color=2563eb"></a>
-<a href="https://github.com/sahaya-savari/sli-vault/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/sahaya-savari/sli-vault/total?label=Downloads"></a>
-
-<p><a href="https://github.com/sahaya-savari/sli-vault">Source</a> · <a href="https://github.com/sahaya-savari/sli-vault/releases">Download</a> · <a href="https://sahaya-savari.github.io/sli-vault/demo/">Demo</a></p>
-</td>
-<td width="33%" valign="top" align="center">
-
-<a href="https://github.com/sahaya-savari/5g-guard"><img src="https://raw.githubusercontent.com/sahaya-savari/5g-guard/main/assets/launcher/app-icon-1024.png" width="80" height="80" alt="5G Guard"></a>
-
-<h3>5G Guard</h3>
-<p>An Android network monitor with fallback alerts, connection analytics and data usage insights.</p>
-<p><sub>Android 12+</sub></p>
-
-<a href="https://github.com/sahaya-savari/5g-guard/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/sahaya-savari/5g-guard?label=Release&color=2563eb"></a>
-<a href="https://github.com/sahaya-savari/5g-guard/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/sahaya-savari/5g-guard/total?label=Downloads"></a>
-
-<p><a href="https://github.com/sahaya-savari/5g-guard">Source</a> · <a href="https://github.com/sahaya-savari/5g-guard/releases">Download</a> · <a href="https://sahaya-savari.github.io/5g-guard/">Website</a></p>
-</td>
+  <td width="33%" align="center" valign="middle"><a href="https://github.com/sahaya-savari/daily-spark"><img src="https://raw.githubusercontent.com/sahaya-savari/daily-spark/main/public/logo-6.png" width="80" height="80" alt="Daily Spark icon"></a></td>
+  <td width="33%" align="center" valign="middle"><a href="https://github.com/sahaya-savari/sli-vault"><img src="https://raw.githubusercontent.com/sahaya-savari/sli-vault/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" width="80" height="80" alt="SLI Vault icon"></a></td>
+  <td width="33%" align="center" valign="middle"><a href="https://github.com/sahaya-savari/5g-guard"><img src="https://raw.githubusercontent.com/sahaya-savari/5g-guard/main/assets/launcher/app-icon-1024.png" width="80" height="80" alt="5G Guard icon"></a></td>
+</tr>
+<tr>
+  <td width="33%" align="center" valign="middle"><strong><a href="https://github.com/sahaya-savari/daily-spark">Daily Spark</a></strong></td>
+  <td width="33%" align="center" valign="middle"><strong><a href="https://github.com/sahaya-savari/sli-vault">SLI Vault</a></strong></td>
+  <td width="33%" align="center" valign="middle"><strong><a href="https://github.com/sahaya-savari/5g-guard">5G Guard</a></strong></td>
+</tr>
+<tr>
+  <td width="33%" align="center" valign="middle">Build habits and track progress with a private, offline-first journal.</td>
+  <td width="33%" align="center" valign="middle">Save and organize links, notes and images in a private local library.</td>
+  <td width="33%" align="center" valign="middle">Monitor network stability, fallback alerts and data usage on Android.</td>
+</tr>
+<tr>
+  <td width="33%" align="center" valign="middle"><sub>Android, Windows, Linux, macOS, Web</sub></td>
+  <td width="33%" align="center" valign="middle"><sub>Android, Windows, Linux</sub></td>
+  <td width="33%" align="center" valign="middle"><sub>Android 12+</sub></td>
+</tr>
+<tr>
+  <td width="33%" align="center" valign="middle"><a href="https://github.com/sahaya-savari/daily-spark/releases"><img alt="Release" src="https://img.shields.io/github/v/release/sahaya-savari/daily-spark?style=flat&amp;label=Release&amp;color=2563eb"></a></td>
+  <td width="33%" align="center" valign="middle"><a href="https://github.com/sahaya-savari/sli-vault/releases"><img alt="Release" src="https://img.shields.io/github/v/release/sahaya-savari/sli-vault?style=flat&amp;label=Release&amp;color=2563eb"></a></td>
+  <td width="33%" align="center" valign="middle"><a href="https://github.com/sahaya-savari/5g-guard/releases"><img alt="Release" src="https://img.shields.io/github/v/release/sahaya-savari/5g-guard?style=flat&amp;label=Release&amp;color=2563eb"></a></td>
+</tr>
+<tr>
+  <td width="33%" align="center" valign="middle"><a href="https://github.com/sahaya-savari/daily-spark/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/sahaya-savari/daily-spark/total?style=flat&amp;label=Downloads&amp;color=2563eb"></a></td>
+  <td width="33%" align="center" valign="middle"><a href="https://github.com/sahaya-savari/sli-vault/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/sahaya-savari/sli-vault/total?style=flat&amp;label=Downloads&amp;color=2563eb"></a></td>
+  <td width="33%" align="center" valign="middle"><a href="https://github.com/sahaya-savari/5g-guard/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/sahaya-savari/5g-guard/total?style=flat&amp;label=Downloads&amp;color=2563eb"></a></td>
+</tr>
+<tr>
+  <td width="33%" align="center" valign="middle"><a href="https://github.com/sahaya-savari/daily-spark">Source</a> · <a href="https://github.com/sahaya-savari/daily-spark/releases">Download</a> · <a href="https://dailyspark.sahayasavari.dev/">Website</a></td>
+  <td width="33%" align="center" valign="middle"><a href="https://github.com/sahaya-savari/sli-vault">Source</a> · <a href="https://github.com/sahaya-savari/sli-vault/releases">Download</a> · <a href="https://slivault.sahayasavari.dev/">Website</a></td>
+  <td width="33%" align="center" valign="middle"><a href="https://github.com/sahaya-savari/5g-guard">Source</a> · <a href="https://github.com/sahaya-savari/5g-guard/releases">Download</a> · <a href="https://sahaya-savari.github.io/5g-guard/">Website</a></td>
 </tr>
 </table>
 
