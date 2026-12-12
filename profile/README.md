@@ -20,7 +20,7 @@ Independent software studio building open-source, privacy-focused applications a
 <tr>
 <td width="33%" valign="top" align="center">
 
-<a href="https://github.com/sahaya-savari/daily-spark"><img src="https://raw.githubusercontent.com/sahaya-savari/daily-spark/main/public/logo-6.png" width="80" alt="Daily Spark"></a>
+<a href="https://github.com/sahaya-savari/daily-spark"><img src="https://raw.githubusercontent.com/sahaya-savari/daily-spark/main/public/logo-6.png" width="80" height="80" alt="Daily Spark"></a>
 
 <h3>Daily Spark</h3>
 <p>A calm, offline-first habit tracker and journal designed to help you build consistency.</p>
@@ -33,6 +33,8 @@ Independent software studio building open-source, privacy-focused applications a
 </td>
 <td width="33%" valign="top" align="center">
 
+<a href="https://github.com/sahaya-savari/sli-vault"><img src="https://raw.githubusercontent.com/sahaya-savari/sli-vault/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" width="80" height="80" alt="SLI Vault"></a>
+
 <h3>SLI Vault</h3>
 <p>A private, local-first library for organizing links, notes and images.</p>
 <p><sub>Android · Windows · Linux</sub></p>
@@ -44,7 +46,7 @@ Independent software studio building open-source, privacy-focused applications a
 </td>
 <td width="33%" valign="top" align="center">
 
-<a href="https://github.com/sahaya-savari/5g-guard"><img src="https://raw.githubusercontent.com/sahaya-savari/5g-guard/main/assets/launcher/app-icon-1024.png" width="80" alt="5G Guard"></a>
+<a href="https://github.com/sahaya-savari/5g-guard"><img src="https://raw.githubusercontent.com/sahaya-savari/5g-guard/main/assets/launcher/app-icon-1024.png" width="80" height="80" alt="5G Guard"></a>
 
 <h3>5G Guard</h3>
 <p>An Android network monitor with fallback alerts, connection analytics and data usage insights.</p>
@@ -76,6 +78,6 @@ Explore a project, report bugs in its issue tracker, suggest improvements or con
 
 Maintained by [Sahaya Savari F.](https://github.com/sahaya-savari) · India
 
-**SavariWorks — Built with purpose.**
+**SavariWorks. Built with purpose.**
 
 </div>
