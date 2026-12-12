@@ -66,6 +66,9 @@ Independent software studio building open-source, privacy-focused applications a
 
 Explore a project, report bugs in its issue tracker, suggest improvements or contribute code. Each project maintains its own documentation and license.
 
+[Contributing](https://github.com/SavariWorks/.github/blob/main/CONTRIBUTING.md) · [Code of conduct](https://github.com/SavariWorks/.github/blob/main/CODE_OF_CONDUCT.md) · [Security](https://github.com/SavariWorks/.github/blob/main/SECURITY.md) · [Support](https://github.com/SavariWorks/.github/blob/main/SUPPORT.md)
+
+
 ---
 
 <div align="center">
