@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/SavariWorks/.github/main/assets/logo.svg" width="104" height="104" alt="SavariWorks logo">
+<img src="https://raw.githubusercontent.com/SavariWorks/.github/main/assets/SavariWorks%20Modern%20Ribbon%20Logo.png" width="320" alt="SavariWorks logo">
 
 # SavariWorks
 
